@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>robotcraft2024_driver_g2</name>
+  <version>1.0.0</version>
+  <description>ROS 1 hardware driver bridge and open-loop trajectory controller for the RobotCraft 2024 mobile robot (Group 2).</description>
+
+  <maintainer email="yusufkozann@outlook.com">Yusuf Kozan</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>catkin</buildtool_depend>
+
+  <depend>geometry_msgs</depend>
+  <depend>nav_msgs</depend>
+  <depend>roscpp</depend>
+  <depend>rospy</depend>
+  <depend>rosserial_arduino</depend>
+  <depend>rosserial_python</depend>
+  <depend>sensor_msgs</depend>
+  <depend>std_msgs</depend>
+  <depend>tf</depend>
+
+  <exec_depend>robot_state_publisher</exec_depend>
+  <exec_depend>robotcraft_robot_description</exec_depend>
+  <exec_depend>rviz</exec_depend>
+</package>

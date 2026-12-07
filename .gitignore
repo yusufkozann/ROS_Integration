@@ -1,0 +1,20 @@
+# ROS catkin workspace artifacts
+build/
+devel/
+install/
+logs/
+.catkin_workspace
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

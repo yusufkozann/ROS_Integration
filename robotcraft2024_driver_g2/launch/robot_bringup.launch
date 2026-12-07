@@ -1,0 +1,14 @@
+<launch>
+  <arg name="port" default="/dev/ttyACM0" />
+  <arg name="baud" default="115200" />
+  <arg name="use_rviz" default="true" />
+
+  <include file="$(find robotcraft2024_driver_g2)/launch/robot_firmware.launch">
+    <arg name="port" value="$(arg port)" />
+    <arg name="baud" value="$(arg baud)" />
+  </include>
+
+  <include file="$(find robotcraft2024_driver_g2)/launch/robot_driver.launch" />
+
+  <include if="$(arg use_rviz)" file="$(find robotcraft2024_driver_g2)/launch/display_robotcraft.launch" />
+</launch>

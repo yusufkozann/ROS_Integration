@@ -1,0 +1,4 @@
+<launch>
+  <rosparam file="$(find robotcraft2024_driver_g2)/config/driver_params.yaml" command="load" />
+  <node pkg="robotcraft2024_driver_g2" type="robot_driver.py" name="robot_driver" output="screen" />
+</launch>
