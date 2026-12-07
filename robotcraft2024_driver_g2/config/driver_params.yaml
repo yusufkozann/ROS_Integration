@@ -1,0 +1,13 @@
+robot_driver:
+  odom_frame: "odom"
+  base_frame: "base_link"
+  ir_input_in_millimeters: false
+
+square_test:
+  linear_speed: 0.05
+  angular_speed: 0.785398
+  side_length: 0.50
+  turn_angle: 1.570796
+  pause_duration: 1.0
+  safety_distance_m: 0.15
+  loop_rate_hz: 10.0

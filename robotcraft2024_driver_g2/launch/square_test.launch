@@ -1,0 +1,4 @@
+<launch>
+  <rosparam file="$(find robotcraft2024_driver_g2)/config/driver_params.yaml" command="load" />
+  <node pkg="robotcraft2024_driver_g2" type="square_test" name="square_test" output="screen" />
+</launch>
